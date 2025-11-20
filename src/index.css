@@ -264,6 +264,38 @@ button:active {
   border: 1px solid #262626;
 }
 
+/* Standings view */
+.standings-card {
+  background: linear-gradient(135deg, #1b1b1b, #121212);
+  border-radius: 22px;
+  padding: 24px 28px 20px;
+  border: 1px solid #262626;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7);
+}
+
+.standings-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.standings-table th,
+.standings-table td {
+  padding: 8px 6px;
+  border-bottom: 1px solid #2b2b2b;
+  text-align: left;
+}
+
+.standings-table th {
+  font-weight: 600;
+  color: #e5e5e5;
+}
+
+.standings-table tr:last-child td {
+  border-bottom: none;
+}
+
 .players-table {
   width: 100%;
   border-collapse: collapse;
