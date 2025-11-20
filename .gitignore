@@ -1,0 +1,19 @@
+# Node modules
+node_modules/
+
+# Vite build output
+dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# OS cruft
+.DS_Store
+
+# Env files (if you ever add them)
+.env
